@@ -1,0 +1,21 @@
+.skills__grid{
+  margin-top: 18px;
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.skills__card{
+  padding: 18px;
+}
+.skills__title{
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+.skills__chips{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media (max-width: 820px){
+  .skills__grid{ grid-template-columns: 1fr; }
+}
