@@ -33,7 +33,7 @@ export const SKILLS = [
   },
   {
     title: "Backend & Tools",
-    items: ["REST APIs", "Firebase (basic)", "Node (basic)", "Git/GitHub"],
+    items: ["REST APIs", "Firebase (basic)", "Node (basic)", "Git/GitHub", "Python"],
   },
   {
     title: "Work Style",

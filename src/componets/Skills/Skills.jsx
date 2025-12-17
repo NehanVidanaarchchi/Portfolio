@@ -22,6 +22,19 @@ export default function Skills() {
           ))}
         </div>
       </div>
+      <div className="tech-icons">
+        <img src="/assets/techicon/Figma.svg" alt="Figma" />
+        <img src="/assets/techicon/Node.js.svg" alt="Node.js" />
+        <img src="/assets/techicon/HTML5.svg" alt="HTML5" />
+        <img src="/assets/techicon/CSS3.svg" alt="CSS3" />
+        <img src="/assets/techicon/React.svg" alt="React" />
+        <img src="/assets/techicon/Flutter.svg" alt="Flutter" />
+        <img src="/assets/techicon/JavaScript.svg" alt="JavaScript" />
+        <img src="/assets/techicon/Firebase.svg" alt="Firebase" />
+        <img src="/assets/techicon/Android Studio.svg" alt="Android Studio" />
+        <img src="/assets/techicon/Arduino.svg" alt="Arduino" />
+        <img src="/assets/techicon/Firebase.svg" alt="Firebase" />
+      </div>
     </section>
   );
 }
