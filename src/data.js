@@ -1,7 +1,7 @@
 export const PROFILE = {
   name: "Nehan Pavindya Vidanarchchi",
   role: "Software Engineer",
-  tagline: "I build modern web & mobile apps that feel premium and perform fast.",
+  tagline: "I build modern web & mobile apps that feel premium and perform fast.\nGraduated from the University of Westminster with a strong foundation in software engineering.",
   location: "Sri Lanka",
   email: "nehanpavindyavidanaarchchi.com",
   phone: "+94 77 537 2562",
@@ -10,7 +10,7 @@ export const PROFILE = {
     { label: "LinkedIn", href: "https://www.linkedin.com/in/nehan-vidanaarachchi-635335245/" },
   ],
   ctas: {
-    primary: { label: "Hire Me", href: "#contact" },
+    primary: { label: "Let’s Work Together", href: "#services" },
     secondary: { label: "View Projects", href: "#projects" },
     resume: { label: "Download CV", href: "https://drive.google.com/file/d/1D6UlwFPxaCMQvfGWLUApjdCpq_jgYX0G/view?usp=sharing" }, // add your google drive link
   },

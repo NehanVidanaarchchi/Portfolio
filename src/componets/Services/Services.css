@@ -1,0 +1,26 @@
+.services__grid{
+  margin-top:18px;
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap:16px;
+}
+.services__card{
+  padding:18px;
+}
+.services__title{
+  font-weight:900;
+  margin-bottom:10px;
+  font-size:16px;
+}
+.services__desc{
+  color: rgba(233,236,255,0.72);
+  line-height:1.7;
+  margin-bottom:14px;
+  font-size:14.5px;
+}
+@media (max-width: 980px){
+  .services__grid{ grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px){
+  .services__grid{ grid-template-columns: 1fr; }
+}
