@@ -10,7 +10,7 @@ export default function Footer() {
             <span className="footer__dot" />
             <span>{PROFILE.name}</span>
           </div>
-          <div className="footer__muted">© {new Date().getFullYear()} • Built with React</div>
+          <div className="footer__muted">© {new Date().getFullYear()}</div>
         </div>
 
         <div className="footer__right">

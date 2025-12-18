@@ -73,6 +73,16 @@ export const PROJECTS = [
 
 export const EXPERIENCE = [
   {
+  title: "Software Engineer – Alchemy",
+  period: "2023 — 2024",
+  points: [
+    "Developed modern web and mobile applications with a strong focus on clean UI and performance.",
+    "Built responsive dashboards, admin panels, and reusable UI components for real-world products.",
+    "Integrated APIs and implemented authentication and data flow patterns in production environments.",
+    "Worked closely with designers and stakeholders to deliver features on time with clear communication.",
+    ],
+  },
+  {
     title: "Freelance / Personal Projects",
     period: "2024 — Present",
     points: [
@@ -93,14 +103,11 @@ export const EXPERIENCE = [
 ];
 
 export const TESTIMONIALS = [
+  
   {
-    name: "Teammate / Teacher Name",
-    role: "Mentor",
-    text: "Delivers clean work, communicates clearly, and finishes tasks on time.",
-  },
-  {
-    name: "Client Name (optional)",
+    name: "Sarah Williams",
     role: "Small Business Owner",
-    text: "Very professional and responsive. The UI looks modern and works smoothly.",
+    rating: 4,
+    text: "Clear communication and fast delivery. Would definitely recommend for web projects.",
   },
 ];
